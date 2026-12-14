@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>김민규 ♥ 손아영 결혼합니다</title>
+<meta name="description" content="2027년 1월 30일 토요일 오후 2시 30분, WI컨벤션 i홀">
+<meta property="og:type" content="website">
+<meta property="og:title" content="김민규 ♥ 손아영 결혼합니다">
+<meta property="og:description" content="2027년 1월 30일 토요일 오후 2시 30분 · WI컨벤션 i홀">
+<meta property="og:image" content="https://niiaig6003.github.io/wedding/img/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Noto+Sans+KR:wght@300;400&display=swap" rel="stylesheet">
+<style>
+  :root { --accent:#8c7d62; --text:#3a3a3a; --sub:#999; --line:#e6e1da; --pink:#f1e3e3; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:'Noto Sans KR',sans-serif; font-weight:300; color:var(--text); background:#fff; line-height:1.8; -webkit-text-size-adjust:100%; }
+  main { max-width:460px; margin:0 auto; background:#fff; overflow:hidden; }
+  section { padding:72px 28px; text-align:center; }
+  h2 { font-family:'Gowun Batang',serif; font-weight:400; color:var(--accent); font-size:24px; margin-bottom:28px; }
+  .serif { font-family:'Gowun Batang',serif; }
+
+  /* cover */
+  .cover { background:var(--pink); padding:40px 24px 48px; }
+  .arch { background:#fbfbfb; border-radius:220px 220px 4px 4px; padding:56px 22px 36px; box-shadow:0 2px 12px rgba(0,0,0,.04); }
+  .arch .eng { color:#b59a5a; letter-spacing:.32em; font-size:13px; line-height:2; margin-bottom:26px; }
+  .arch .photo { width:100%; aspect-ratio:3/4; object-fit:cover; border-radius:160px 160px 0 0; display:block; }
+  .arch .names { font-family:'Gowun Batang',serif; font-size:24px; letter-spacing:.2em; color:#7d7363; margin:30px 0 10px; }
+  .arch .names span { color:#ccc; margin:0 .5em; }
+  .arch .when { font-family:'Gowun Batang',serif; color:#8c8273; font-size:15px; line-height:1.9; }
+
+  /* greeting */
+  .card { border:1px solid var(--line); border-radius:16px; padding:40px 18px; }
+  .card p.msg { font-size:15px; line-height:2.4; }
+  .parents { margin-top:36px; display:grid; grid-template-columns:auto auto; justify-content:center; gap:10px 18px; align-items:baseline; }
+  .parents .p { color:var(--sub); font-size:15px; text-align:right; }
+  .parents .n { font-size:19px; text-align:left; font-weight:400; }
+
+  /* calendar */
+  .date { font-size:16px; margin-bottom:24px; }
+  .cal { background:#f6f4f1; border-radius:16px; padding:24px 18px 20px; }
+  .cal .m { font-size:22px; color:#a99e8c; padding-bottom:12px; border-bottom:1px solid #cfc6b8; margin:0 10px 12px; }
+  .cal table { width:100%; border-collapse:collapse; font-size:15px; }
+  .cal td, .cal th { height:42px; font-weight:400; }
+  .cal .sun { color:#d9534f; } .cal .sat { color:#5b4fd9; }
+  .cal .day b { display:inline-flex; width:36px; height:36px; border-radius:50%; background:var(--accent); color:#fff; align-items:center; justify-content:center; font-weight:400; }
+
+  /* gallery */
+  .gallery { padding-left:0; padding-right:0; }
+  .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:3px; }
+  .grid img { width:100%; aspect-ratio:1; object-fit:cover; display:block; cursor:pointer; }
+  .hint { color:var(--sub); font-size:13px; margin-top:16px; }
+
+  /* venue */
+  .venue-name { font-size:19px; font-weight:400; }
+  .addr { color:#666; font-size:15px; margin-bottom:24px; }
+  .copy { border:0; background:none; color:var(--accent); font-size:13px; text-decoration:underline; margin-left:6px; cursor:pointer; font-family:inherit; }
+  .maps { display:flex; border:1px solid var(--line); border-radius:40px; overflow:hidden; margin-bottom:24px; }
+  .maps a { flex:1; padding:12px 0; color:var(--text); text-decoration:none; font-size:14px; }
+  .maps a + a { border-left:1px solid var(--line); }
+  details { border:1px solid var(--line); border-radius:12px; text-align:left; margin-bottom:12px; }
+  summary { list-style:none; padding:16px 20px; font-size:16px; cursor:pointer; display:flex; justify-content:space-between; }
+  summary::-webkit-details-marker { display:none; }
+  summary::after { content:'⌄'; color:#aaa; }
+  details[open] summary::after { content:'⌃'; }
+  details div { padding:0 20px 18px; color:#888; font-size:14px; line-height:1.9; }
+  details div p + p { margin-top:4px; }
+  details div .h { margin-top:12px; }
+
+  .closing p { font-size:15px; line-height:2.2; }
+  footer { text-align:center; color:#bbb; font-size:12px; padding:20px 0 40px; }
+
+  /* lightbox */
+  .lb { position:fixed; inset:0; background:rgba(0,0,0,.92); display:none; align-items:center; justify-content:center; z-index:10; }
+  .lb.on { display:flex; }
+  .lb img { max-width:100%; max-height:88vh; }
+  .lb button { position:absolute; background:none; border:0; color:#fff; font-size:30px; padding:16px; cursor:pointer; }
+  .lb .x { top:6px; right:6px; } .lb .prev { left:0; } .lb .next { right:0; }
+  .lb .cnt { position:absolute; bottom:18px; color:#ccc; font-size:13px; }
+  .toast { position:fixed; left:50%; bottom:40px; transform:translateX(-50%); background:rgba(0,0,0,.7); color:#fff; padding:8px 18px; border-radius:20px; font-size:13px; opacity:0; transition:opacity .3s; pointer-events:none; }
+  .toast.on { opacity:1; }
+</style>
+</head>
+<body>
+<main>
+
+  <section class="cover">
+    <div class="arch">
+      <p class="eng">INVITE YOU<br>TO THE WEDDING</p>
+      <img class="photo" src="img/01.jpg" alt="김민규 손아영">
+      <p class="names">김민규<span>|</span>손아영</p>
+      <p class="when">2027년 1월 30일 토요일 오후 2시 30분<br>WI컨벤션 i홀</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>초대합니다</h2>
+    <div class="card">
+      <p class="msg">함께하면 모든 것이 행복해지는<br>사람을 만났습니다.<br>있는 그대로 사랑하고<br>변함없이 서로를 아끼며 살겠습니다.<br>저희 두 사람이 부부로서 내딛는 첫 시작을<br>함께하시어 축복해 주시면 감사하겠습니다.</p>
+      <div class="parents">
+        <span class="p">김경호·김미자의 차남</span><span class="n">김민규</span>
+        <span class="p">손현식·정혜선의 차녀</span><span class="n">손아영</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>예식 일정</h2>
+    <p class="date">2027년 1월 30일 토요일 오후 2시 30분</p>
+    <div class="cal">
+      <p class="m">1월</p>
+      <table id="cal"></table>
+    </div>
+  </section>
+
+  <section class="gallery">
+    <h2>갤러리</h2>
+    <div class="grid" id="grid"></div>
+    <p class="hint">사진을 누르면 크게 보실 수 있습니다</p>
+  </section>
+
+  <section>
+    <h2>예식 장소 안내</h2>
+    <p class="venue-name">WI컨벤션 i홀</p>
+    <p class="addr">경기 수원시 팔달구 월드컵로 310<button class="copy" id="copy">복사</button></p>
+    <div class="maps">
+      <a href="https://map.naver.com/p/search/WI%EC%BB%A8%EB%B2%A4%EC%85%98" target="_blank" rel="noopener">네이버지도</a>
+      <a href="tmap://search?name=WI%EC%BB%A8%EB%B2%A4%EC%85%98">T MAP</a>
+      <a href="https://map.kakao.com/link/search/WI%EC%BB%A8%EB%B2%A4%EC%85%98" target="_blank" rel="noopener">카카오맵</a>
+    </div>
+
+    <details>
+      <summary>주차 안내</summary>
+      <div><p>[주차]</p><p>"WI 컨벤션" 또는 "수원월드컵경기장 4주차장 또는 7주차장" 입력</p></div>
+    </details>
+    <details>
+      <summary>지하철(셔틀버스) 이용 시</summary>
+      <div><p>[지하철(셔틀버스)]</p><p>수원시청역(수인분당선) 9번출구 앞</p><p>셔틀버스 운행 (정시기준 20분 간격)</p></div>
+    </details>
+    <details>
+      <summary>버스 이용 시</summary>
+      <div>
+        <p>[광역버스 (수원월드컵경기장, 동성중학교 하차)]</p>
+        <p>서울역버스환승센터 (6번 승강장): 8800번</p>
+        <p>2호선 을지로입구역 5번 출구 (500M 도보) 명동성당, 남대문세무서 승차 : 8800번</p>
+        <p>2호선 사당역 4번출구 30M 직진(사당역 4번출구 승차) : 7001번</p>
+        <p>2호선 사당역 3번출구 110M 직진(사당역 중 승차) : 7000번</p>
+        <p>2호선 강남역 5번출구 75M 직진(강남역나라빌딩 앞 승차) : 3007번</p>
+        <p>3호선 양재역 9번출구 10M 직진 (양재역커피빈 앞 승차) : 3007번, 3008번</p>
+        <p>2호선 잠실역(송파구청) 2번출구 90M 직진 (잠실역, 롯데월드 승차) : 1007-1번</p>
+        <p>야탑역 1번출구, 종합버스터미널 승차 140M 직진 : 4000번, 4500번</p>
+        <p class="h">[지선버스 (수원월드컵경기장, 동성중학교 하차)]</p>
+        <p>수원시청역 1번출구 180M 직진 (국민연금공단, 경인일보 정류장) 80번</p>
+        <p>수원시청역 9번출구 94M 직진 (국민연금공단 정류장): 99-2번, 4000번, 4500번</p>
+        <p>수원터미널 정류장 : 80번, 3007번, 4000번, 4500번, 7001번, 8800번</p>
+        <p>서현역 AK플라자 정류장 : 720-1번</p>
+      </div>
+    </details>
+  </section>
+
+  <footer>김민규 ♥ 손아영</footer>
+</main>
+
+<div class="lb" id="lb">
+  <button class="x" aria-label="닫기">✕</button>
+  <button class="prev" aria-label="이전">‹</button>
+  <img id="lbimg" alt="">
+  <button class="next" aria-label="다음">›</button>
+  <span class="cnt" id="cnt"></span>
+</div>
+<div class="toast" id="toast">주소가 복사되었습니다</div>
+
+<script>
+  // calendar: January 2027 (Jan 1 is Friday)
+  (function(){
+    var h='<tr><th class="sun">일</th><th>월</th><th>화</th><th>수</th><th>목</th><th>금</th><th class="sat">토</th></tr><tr>';
+    var start=5, d=1, cell=0;
+    for(;cell<start;cell++) h+='<td></td>';
+    for(;d<=31;d++,cell++){
+      if(cell%7===0 && cell) h+='</tr><tr>';
+      var cls=(cell%7===0||d===1)?'sun':(cell%7===6?'sat':'');
+      h+='<td class="'+cls+(d===30?' day':'')+'">'+(d===30?'<b>30</b>':d)+'</td>';
+    }
+    document.getElementById('cal').innerHTML=h+'</tr>';
+  })();
+
+  // gallery
+  var N=14, cur=0, grid=document.getElementById('grid');
+  function pad(n){return (n<10?'0':'')+n;}
+  for(var i=1;i<=N;i++){
+    var im=document.createElement('img');
+    im.src='img/t'+pad(i)+'.jpg'; im.loading='lazy'; im.alt='';
+    im.dataset.i=i-1; im.onclick=function(){open(+this.dataset.i);};
+    grid.appendChild(im);
+  }
+  var lb=document.getElementById('lb'), lbimg=document.getElementById('lbimg'), cnt=document.getElementById('cnt');
+  function show(){ lbimg.src='img/'+pad(cur+1)+'.jpg'; cnt.textContent=(cur+1)+' / '+N; }
+  function open(i){ cur=i; show(); lb.classList.add('on'); document.body.style.overflow='hidden'; }
+  function close(){ lb.classList.remove('on'); document.body.style.overflow=''; }
+  function step(s){ cur=(cur+s+N)%N; show(); }
+  lb.querySelector('.x').onclick=close;
+  lb.querySelector('.prev').onclick=function(){step(-1);};
+  lb.querySelector('.next').onclick=function(){step(1);};
+  lb.onclick=function(e){ if(e.target===lb) close(); };
+  var sx=0;
+  lb.addEventListener('touchstart',function(e){sx=e.touches[0].clientX;},{passive:true});
+  lb.addEventListener('touchend',function(e){var dx=e.changedTouches[0].clientX-sx; if(Math.abs(dx)>50) step(dx<0?1:-1);});
+
+  // copy address
+  document.getElementById('copy').onclick=function(){
+    var t='경기 수원시 팔달구 월드컵로 310', toast=document.getElementById('toast');
+    function done(){ toast.classList.add('on'); setTimeout(function(){toast.classList.remove('on');},1500); }
+    if(navigator.clipboard) navigator.clipboard.writeText(t).then(done,done);
+    else { var a=document.createElement('textarea'); a.value=t; document.body.appendChild(a); a.select(); try{document.execCommand('copy');}catch(e){} a.remove(); done(); }
+  };
+</script>
+</body>
+</html>
